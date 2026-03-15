@@ -1,0 +1,12 @@
+{
+  "name": "resume-analyzer",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "concurrently \"cd backend/backend && python manage.py runserver\" \"cd frontend && npm start\""
+  },
+  "dependencies": {
+    "concurrently": "^9.2.1"
+  }
+}
+

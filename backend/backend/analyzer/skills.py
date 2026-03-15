@@ -1,0 +1,18 @@
+SKILLS_DB = [
+    "python",
+    "java",
+    "c++",
+    "machine learning",
+    "deep learning",
+    "django",
+    "react",
+    "javascript",
+    "html",
+    "css",
+    "sql",
+    "data analysis",
+    "tensorflow",
+    "pandas",
+    "numpy",
+    "ai",
+]
